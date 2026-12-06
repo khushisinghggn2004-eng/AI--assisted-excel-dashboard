@@ -113,5 +113,5 @@ The workbook `AdventureWorks_Sales_Dashboard.xlsx` contains:
 ## 11. Conclusion
 
 The company is growing fast, with H1 2017 revenue already at 98.5% of full-year 2016. But growth is built on selling many more bikes at a lower average price, and almost all revenue and profit come from bikes. The most valuable next steps are to protect profit per bike, use high-margin accessories and bundles to diversify, convert accessory-only customers into bike buyers, and deepen repeat buying and regional plans. The dataset does not contain discounts, returns, targets or marketing data, so the reasons behind some changes (for example the range expansion in July 2016) need to be confirmed with the business.
-**Author:** [khushi Singh] · [https://github.com/khushisinghggn2004-eng)] · [khushisinghggn2004@gmail.com]
+**Author:** [khushi Singh] · [https://github.com/khushisinghggn2004-eng)] · [khushisinghggn2004@gmail.com] . [https://www.linkedin.com/in/khushi-singh-4295b9426/]
 
